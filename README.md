@@ -10,6 +10,8 @@ Some of what I build there turns out to be useful beyond my own rack. This is wh
 
 ## Projects
 
+![Map of the projects: compose-gitops and infisical-systemd-tpm around Docker Compose hosts, privx-onprem-ha for privileged access, strix-halo-llm-server for local AI](docs/images/map.svg)
+
 | Project | What it does | Status |
 | --- | --- | --- |
 | [infisical-systemd-tpm](https://github.com/LukArby/infisical-systemd-tpm) | Docker Compose secrets from Infisical with no `.env` files on disk, and the machine credential sealed by the host's TPM | Released |
