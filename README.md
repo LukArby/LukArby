@@ -19,6 +19,7 @@ Some of what I build there turns out to be useful beyond my own rack. This is wh
 | [strix-halo-llm-server](https://github.com/LukArby/strix-halo-llm-server) | Local LLM server on an AMD Strix Halo mini PC: BIOS, GPU memory tuning to 84 GiB, llama.cpp over Vulkan in router mode, benchmarks and firewall | Released |
 | [compose-gitops](https://github.com/LukArby/compose-gitops) | Docker Compose updates without Kubernetes: Renovate merge requests, Ansible deploy with health check and rollback, secrets masked in logs | Released |
 | [conjur-oss-lab](https://github.com/LukArby/conjur-oss-lab) | Conjur for people who already know PAM: a study guide in eight chapters and a Conjur Open Source lab you can rebuild with Docker Compose | Released |
+| [cyberark-pam-install-guide](https://github.com/LukArby/cyberark-pam-install-guide) | Installing CyberArk PAM Self-Hosted component by component, with firewall flows, checklists and troubleshooting, plus a 14.x to 15.2 upgrade guide and runbook | Released |
 
 ## What I work with
 
