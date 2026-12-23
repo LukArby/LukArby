@@ -1,0 +1,29 @@
+<p align="center">
+<img src="assets/banner.svg" alt="Luca Arbia, security architect: PAM, secrets management, self-hosted infrastructure" width="100%">
+</p>
+
+## Hi, I'm Luca
+
+Security architect based in Italy. My day job is privileged access management. In my spare time I run a homelab where every service lives in Git, updates arrive as merge requests, and no secret sits on disk in plain text.
+
+Some of what I build there turns out to be useful beyond my own rack. This is where I publish it.
+
+## Projects
+
+| Project | What it does | Status |
+| --- | --- | --- |
+| `infisical-systemd-tpm` | Secrets for Docker Compose that only ever exist in RAM, with the machine credential sealed by the host's TPM | In progress |
+
+## What I work with
+
+| Area | Tools |
+| --- | --- |
+| Privileged access | CyberArk, PrivX |
+| Secrets | Infisical, Conjur, systemd-creds with TPM 2.0 |
+| Infrastructure as code | OpenTofu, Ansible |
+| Delivery | Docker Compose, GitLab CI, Renovate |
+| Platform | Proxmox, OPNsense, Traefik |
+
+## Ground rules
+
+Everything here is personal work, written on my own time and shared as is under the MIT license. Nothing in these repositories comes from an employer or a customer.
