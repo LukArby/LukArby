@@ -4,7 +4,7 @@
 
 ## Hi, I'm Luca
 
-Security architect based in Italy. My day job is privileged access management. In my spare time I run a homelab where every service lives in Git, updates arrive as merge requests, and no secret sits on disk in plain text.
+Security architect based in Italy. My day job is privileged access management. In my spare time I run a homelab where every service lives in Git, updates arrive as merge requests, and secrets stay out of the repositories and out of `.env` files.
 
 Some of what I build there turns out to be useful beyond my own rack. This is where I publish it.
 
@@ -12,7 +12,7 @@ Some of what I build there turns out to be useful beyond my own rack. This is wh
 
 | Project | What it does | Status |
 | --- | --- | --- |
-| `infisical-systemd-tpm` | Secrets for Docker Compose that only ever exist in RAM, with the machine credential sealed by the host's TPM | In progress |
+| `infisical-systemd-tpm` | Docker Compose secrets from Infisical with no `.env` files on disk, and the machine credential sealed by the host's TPM | In progress |
 
 ## What I work with
 
