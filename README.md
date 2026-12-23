@@ -13,6 +13,7 @@ Some of what I build there turns out to be useful beyond my own rack. This is wh
 | Project | What it does | Status |
 | --- | --- | --- |
 | [infisical-systemd-tpm](https://github.com/LukArby/infisical-systemd-tpm) | Docker Compose secrets from Infisical with no `.env` files on disk, and the machine credential sealed by the host's TPM | Released |
+| [privx-onprem-ha](https://github.com/LukArby/privx-onprem-ha) | Install kit for SSH PrivX 46 on-premises in high availability: one variables file, one script per node role, HAProxy template and production runbooks | Released |
 
 ## What I work with
 
