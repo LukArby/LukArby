@@ -14,6 +14,7 @@ Some of what I build there turns out to be useful beyond my own rack. This is wh
 | --- | --- | --- |
 | [infisical-systemd-tpm](https://github.com/LukArby/infisical-systemd-tpm) | Docker Compose secrets from Infisical with no `.env` files on disk, and the machine credential sealed by the host's TPM | Released |
 | [privx-onprem-ha](https://github.com/LukArby/privx-onprem-ha) | Install kit for SSH PrivX 46 on-premises in high availability: one variables file, one script per node role, HAProxy template and production runbooks | Released |
+| [strix-halo-llm-server](https://github.com/LukArby/strix-halo-llm-server) | Local LLM server on an AMD Strix Halo mini PC: BIOS, GPU memory tuning to 84 GiB, llama.cpp over Vulkan in router mode, benchmarks and firewall | Released |
 
 ## What I work with
 
@@ -24,6 +25,7 @@ Some of what I build there turns out to be useful beyond my own rack. This is wh
 | Infrastructure as code | OpenTofu, Ansible |
 | Delivery | Docker Compose, GitLab CI, Renovate |
 | Platform | Proxmox, OPNsense, Traefik |
+| Local AI | llama.cpp on AMD Strix Halo |
 
 ## Ground rules
 
