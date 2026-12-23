@@ -12,7 +12,7 @@ Some of what I build there turns out to be useful beyond my own rack. This is wh
 
 | Project | What it does | Status |
 | --- | --- | --- |
-| `infisical-systemd-tpm` | Docker Compose secrets from Infisical with no `.env` files on disk, and the machine credential sealed by the host's TPM | In progress |
+| [infisical-systemd-tpm](https://github.com/LukArby/infisical-systemd-tpm) | Docker Compose secrets from Infisical with no `.env` files on disk, and the machine credential sealed by the host's TPM | Released |
 
 ## What I work with
 
